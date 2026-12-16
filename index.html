@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting more AI-pilled every day · Yasir Chowdhrey</title>
+<meta name="description" content="Each time I learned to do something new with AI, I started seeing a use for it somewhere else.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Getting more AI-pilled every day">
+<meta property="og:description" content="One line, handed from work to building to home to learning, and still going.">
+<link rel="canonical" href="https://ychowdhrey.github.io/ai-journey/">
+<meta property="og:url" content="https://ychowdhrey.github.io/ai-journey/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ychowdhrey.github.io/ai-journey/og-preview.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/newsreader@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/newsreader@5/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5/500.css">
+<style>:root{--paper:#F4EFE4;--ink:#1B2340;--ink-2:#4A5170;--rule:#D3CAB6;--home:#C4532B;
+  --serif-d:"Fraunces",Georgia,serif;--serif:"Newsreader",Georgia,serif;--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.5}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2.5px solid var(--ink);outline-offset:3px;border-radius:3px}
+.page{max-width:1440px;margin:0 auto;padding:30px 40px 26px}
+.masthead{display:flex;justify-content:space-between;border-bottom:1px solid var(--ink);padding-bottom:10px}
+.byline{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase}
+.byline.dim{color:var(--ink-2);letter-spacing:.1em}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:end;padding:30px 0 18px}
+h1{font-family:var(--serif-d);font-weight:600;font-size:clamp(40px,5.2vw,74px);line-height:.98;letter-spacing:-.02em;margin:0}
+h1 em{font-weight:400}
+.deck{font-size:19px;line-height:1.5;margin:0 0 14px;max-width:34em}
+.key{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 20px;font-family:var(--sans);font-size:13px;color:var(--ink-2)}
+.key li{display:flex;align-items:center;gap:8px}
+.key i{display:inline-block;width:28px;height:0}
+.k-solid{border-top:3px solid var(--ink)} .k-need{border-top:2.4px dashed var(--home)} .k-dot{border-top:3.5px dotted var(--ink)}
+.journey{border-top:1px solid var(--rule);padding-top:10px}
+.hint{font-family:var(--sans);font-size:12.5px;color:var(--ink-2);margin:0 0 4px;text-align:right}
+
+/* map */
+.map{position:relative;width:100%;aspect-ratio:1400/668;container-type:inline-size}
+.lines{position:absolute;inset:0;width:100%;height:100%}
+.lane-name{position:absolute;left:0;transform:translateY(-50%);font-family:var(--mono);font-weight:500;font-size:max(10.5px,.86cqw);letter-spacing:.1em;text-transform:uppercase}
+.stopbtn{position:absolute;width:0;height:0;padding:0;border:0;background:none;cursor:pointer;color:var(--ink);font:inherit}
+.stopbtn .dot{position:absolute;left:-17px;top:-17px;width:34px;height:34px;border-radius:50%;background:var(--c);color:var(--paper);display:grid;place-items:center;
+  font-family:var(--sans);font-weight:600;font-size:14px;box-shadow:0 0 0 4px var(--paper);transition:transform .15s,box-shadow .15s}
+.stopbtn:hover .dot{transform:scale(1.1)}
+.stopbtn.on .dot{box-shadow:0 0 0 4px var(--paper),0 0 0 7px var(--c)}
+.stopbtn.next .dot{background:var(--paper);border:3px dotted var(--ink);box-shadow:none;width:30px;height:30px;left:-15px;top:-15px}
+.stopbtn.next.on .dot{border-style:solid}
+.lab{position:absolute;width:12cqw;left:-6cqw;text-align:center;display:flex;flex-direction:column;gap:2px;pointer-events:auto}
+.tight .lab{width:9.4cqw;left:-4.7cqw}
+.wide .lab{width:15cqw;left:-7.5cqw}
+.above .lab{bottom:26px} .below .lab{top:26px}
+.right .lab{left:28px;top:-.9em;text-align:left;width:12cqw}
+.next .lab{left:auto;right:-4px;top:26px;text-align:right;width:11cqw}
+.lab .t{font-family:var(--serif-d);font-weight:600;font-size:max(13px,1.2cqw);line-height:1.12}
+.lab .c{font-family:var(--serif);font-style:italic;font-size:max(11.5px,.98cqw);line-height:1.22;color:var(--ink-2)}
+.lab .nd{font-family:var(--serif);font-style:italic;font-size:max(11.5px,.98cqw);line-height:1.22;color:var(--home)}
+.stopbtn.on .t{text-decoration:underline;text-decoration-color:var(--c);text-decoration-thickness:2px;text-underline-offset:4px}
+.legend{display:none}
+
+/* story panel */
+.panel{border-top:1px solid var(--ink);margin-top:8px;padding:20px 0 6px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 40px;align-items:start}
+.story{max-width:62em}
+.js .story:not(.on){display:none}
+.story + .story{margin-top:28px}
+.js .story + .story{margin-top:0}
+.eyebrow{display:block;font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--c);margin-bottom:4px}
+.story h3{font-family:var(--serif-d);font-weight:600;font-size:30px;line-height:1.12;margin:0 0 10px;letter-spacing:-.01em}
+.hop,.needline{margin:0 0 6px;font-style:italic;font-size:18px;line-height:1.4;color:var(--ink-2)}
+.needline{color:var(--home)}
+.k{font-family:var(--mono);font-style:normal;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;margin-right:10px;color:var(--ink)}
+.needline .k{color:var(--home)}
+.note{font-family:var(--sans);font-size:16.5px;line-height:1.55;margin:10px 0 0;max-width:42em;color:#2A3150}
+.proof{font-family:var(--sans);font-size:14px;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:4px 18px}
+.proof a{color:var(--ink-2)} .proof a::after{content:" ↗"}
+.loopline{font-family:var(--mono);font-size:14px;font-weight:500;margin:10px 0 0}
+.stepper{display:none;align-items:center;gap:12px;font-family:var(--sans);font-size:14px}
+.js .stepper{display:flex}
+.stepper button{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--ink);border-radius:999px;padding:7px 14px;cursor:pointer}
+.stepper button:hover{background:var(--ink);color:var(--paper)}
+.stepper button:disabled{opacity:.35;cursor:default;background:transparent;color:var(--ink)}
+.count{font-family:var(--mono);font-size:12px;color:var(--ink-2);min-width:4.5em;text-align:center}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--rule);margin-top:24px;padding-top:12px;font-family:var(--sans);font-size:12.5px;color:var(--ink-2)}
+footer p{margin:0}
+
+/* narrow screens: same horizontal map, numbers only, story below */
+@media (max-width:899px){
+  .page{padding:20px 16px 22px}
+  .byline.dim{display:none}
+  .hero{grid-template-columns:1fr;gap:14px;padding:22px 0 16px}
+  .deck{font-size:17.5px}
+  .hint{text-align:left}
+  .map{aspect-ratio:1400/700}
+  .lane-name,.lab{display:none}
+  .stopbtn .dot{width:24px;height:24px;left:-12px;top:-12px;font-size:11px;box-shadow:0 0 0 2px var(--paper)}
+  .stopbtn.on .dot{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--c)}
+  .stopbtn.next .dot{width:20px;height:20px;left:-10px;top:-10px;border-width:2px}
+  .stopbtn::before{content:"";position:absolute;left:-20px;top:-20px;width:40px;height:40px}
+  .legend{display:flex;flex-wrap:wrap;gap:4px 14px;list-style:none;margin:6px 0 0;padding:0;font-family:var(--sans);font-size:12.5px;color:var(--ink-2)}
+  .legend li{display:flex;align-items:center;gap:6px}
+  .legend i{width:10px;height:10px;border-radius:50%}
+  .panel{grid-template-columns:1fr;padding-top:16px}
+  .stepper{order:-1;justify-content:space-between}
+  .story h3{font-size:24px}
+  .hop,.needline{font-size:16.5px}
+  .note{font-size:15.5px}
+}
+
+@media print{
+  @page{size:A4 landscape;margin:8mm 10mm}
+  body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page{max-width:none;padding:0}
+  .hero{padding:10px 0 6px;gap:30px}
+  h1{font-size:34px}
+  .deck{font-size:11.5px;margin-bottom:6px}
+  .key{font-size:9.5px}
+  .hint,.js .stepper{display:none}
+  .panel{display:block;margin-top:4px;padding-top:8px}
+  .stories{columns:5;column-gap:16px}
+  .js .story:not(.on),.story{display:block!important;break-inside:avoid;margin:0 0 8px!important}
+  .story .hop,.story .needline,.story .proof,.story .loopline{display:none}
+  .eyebrow{font-size:7px;margin-bottom:1px}
+  .story h3{font-size:10.5px;margin:0 0 2px}
+  .note{font-size:8.2px;line-height:1.35;margin:0}
+  .journey{padding-top:2px}
+  .map{width:94%;margin:0 auto}
+  .map{width:80%}
+  .lab .t{font-size:1.15cqw} .lab .c,.lab .nd{font-size:.92cqw}
+  .stopbtn.on .dot{box-shadow:0 0 0 4px #fff} .stopbtn.on .t{text-decoration:none}
+  footer{font-size:7.5px;margin-top:0;padding-top:3px}
+  .masthead{padding-bottom:5px}
+  .hero{padding:6px 0 4px}
+  a{text-decoration:none}
+}
+@media (prefers-reduced-motion:reduce){.stopbtn .dot{transition:none}}
+.stopbtn:focus-visible{outline:none}.stopbtn:focus-visible .dot{outline:2.5px solid var(--ink);outline-offset:4px}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="masthead"><span class="byline">Yasir Chowdhrey</span><span class="byline dim">A relay, not a timeline</span></header>
+  <section class="hero">
+    <h1>Getting more <em>AI-pilled</em> every day</h1>
+    <div>
+      <p class="deck">I started writing prompts when ChatGPT came out. Now I use AI to teach, learn, solve problems at work and build things of my own. Each time I learned to do something new, I started seeing a use for it somewhere else.</p>
+      <ul class="key" aria-label="How to read the line">
+        <li><i class="k-solid"></i>A skill carried to the next stop</li>
+        <li><i class="k-need"></i>A need that pulled the line in</li>
+        <li><i class="k-dot"></i>Still going</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="journey" aria-label="The relay: nine stops across five parts of life">
+    <p class="hint">Select a stop to read its story.</p>
+    <div class="map" role="group" aria-label="Stops on the line, in order">
+      <svg class="lines" viewBox="0 0 1400 668" aria-hidden="true" focusable="false"><line x1="150" y1="568" x2="1396" y2="568" stroke="#C4532B" stroke-opacity=".3" stroke-width="1.2"/><line x1="150" y1="454" x2="1396" y2="454" stroke="#1F6FA8" stroke-opacity=".3" stroke-width="1.2"/><line x1="150" y1="340" x2="1396" y2="340" stroke="#1E8A68" stroke-opacity=".3" stroke-width="1.2"/><line x1="150" y1="226" x2="1396" y2="226" stroke="#9A4F86" stroke-opacity=".3" stroke-width="1.2"/><line x1="150" y1="112" x2="1396" y2="112" stroke="#A86A0A" stroke-opacity=".3" stroke-width="1.2"/><path d="M210 454 C 277.0 454, 277.0 340, 344 340 M344 340 C 411.0 340, 411.0 340, 478 340 M478 340 C 612.0 340, 612.0 454, 746 454 M746 454 C 813.0 454, 813.0 340, 880 340 M880 340 C 947.0 340, 947.0 226, 1014 226 M1014 226 C 1081.0 226, 1081.0 226, 1148 226 M1148 226 C 1215.0 226, 1215.0 112, 1282 112" fill="none" stroke="#1B2340" stroke-width="3" stroke-linecap="round"/><path d="M478 340 C 545.0 340, 545.0 568, 612 568" fill="none" stroke="#1B2340" stroke-width="3" stroke-linecap="round"/><path d="M612 662 L612 594" fill="none" stroke="#C4532B" stroke-width="2.4" stroke-dasharray="7 6"/><path d="M605 602 L612 592 L619 602" fill="none" stroke="#C4532B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M1282 112 C 1334 112, 1326 226, 1358 226" fill="none" stroke="#1B2340" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 11"/><path d="M1362 217 L1374 226 L1362 235" fill="none" stroke="#1B2340" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="lane-name" style="top:85.030%;color:#C4532B">At home</span><span class="lane-name" style="top:67.964%;color:#1F6FA8">At work</span><span class="lane-name" style="top:50.898%;color:#1E8A68">Building</span><span class="lane-name" style="top:33.832%;color:#9A4F86">Learning</span><span class="lane-name" style="top:16.766%;color:#A86A0A">Testing</span>
+      <button type="button" class="stopbtn below" data-i="0" style="left:15.000%;top:67.964%;--c:#1F6FA8" aria-label="Stop 1, At work: Usable copy"><span class="dot">1</span><span class="lab" aria-hidden="true"><span class="t">Usable copy</span><span class="c">when ChatGPT came out</span></span></button><button type="button" class="stopbtn above tight" data-i="1" style="left:24.571%;top:50.898%;--c:#1E8A68" aria-label="Stop 2, Building: Prompt pack"><span class="dot">2</span><span class="lab" aria-hidden="true"><span class="t">Prompt pack</span><span class="c">carried: prompts written down</span></span></button><button type="button" class="stopbtn above tight" data-i="2" style="left:34.143%;top:50.898%;--c:#1E8A68" aria-label="Stop 3, Building: Custom GPTs"><span class="dot">3</span><span class="lab" aria-hidden="true"><span class="t">Custom GPTs</span><span class="c">carried: reusable, with built-in knowledge</span></span></button><button type="button" class="stopbtn right" data-i="3" style="left:43.714%;top:85.030%;--c:#C4532B" aria-label="Stop 4, At home: Arabic voice buddy"><span class="dot">4</span><span class="lab" aria-hidden="true"><span class="t">Arabic voice buddy</span><span class="nd">need: son practising Arabic</span><span class="c">carried: a voice tutor for Arabic practice</span></span></button><button type="button" class="stopbtn below wide" data-i="4" style="left:53.286%;top:67.964%;--c:#1F6FA8" aria-label="Stop 5, At work: FAQ answer check"><span class="dot">5</span><span class="lab" aria-hidden="true"><span class="t">FAQ answer check</span><span class="c">carried: GPTs for the FAQ check</span></span></button><button type="button" class="stopbtn below tight" data-i="5" style="left:62.857%;top:50.898%;--c:#1E8A68" aria-label="Stop 6, Building: Commerce auditor"><span class="dot">6</span><span class="lab" aria-hidden="true"><span class="t">Commerce auditor</span><span class="c">carried: start from the shopper&#x27;s question</span></span></button><button type="button" class="stopbtn above tight" data-i="6" style="left:72.429%;top:33.832%;--c:#9A4F86" aria-label="Stop 7, Learning: Address model, co-built"><span class="dot">7</span><span class="lab" aria-hidden="true"><span class="t">Address model, co-built</span><span class="c">carried: from tools to a model</span></span></button><button type="button" class="stopbtn above tight" data-i="7" style="left:82.000%;top:33.832%;--c:#9A4F86" aria-label="Stop 8, Learning: Back to probability"><span class="dot">8</span><span class="lab" aria-hidden="true"><span class="t">Back to probability</span><span class="c">carried: what&#x27;s underneath?</span></span></button><button type="button" class="stopbtn above wide" data-i="8" style="left:91.571%;top:16.766%;--c:#A86A0A" aria-label="Stop 9, Testing: Prompt test: 2,460 runs"><span class="dot">9</span><span class="lab" aria-hidden="true"><span class="t">Prompt test: 2,460 runs</span><span class="c">carried: does it actually help?</span></span></button><button type="button" class="stopbtn next" data-i="9" style="left:98.429%;top:33.832%;--c:#1B2340" aria-label="Next: there's more to build"><span class="dot"></span><span class="lab" aria-hidden="true"><span class="t">There's more to build</span><span class="c">learn → experiment → build → repeat</span></span></button>
+    </div>
+    <ul class="legend" aria-label="Lanes"><li><i style="background:#C4532B"></i>At home</li><li><i style="background:#1F6FA8"></i>At work</li><li><i style="background:#1E8A68"></i>Building</li><li><i style="background:#9A4F86"></i>Learning</li><li><i style="background:#A86A0A"></i>Testing</li></ul>
+    <div class="panel">
+      <div class="stories" aria-live="polite"><article class="story" data-i="0" style="--c:#1F6FA8" aria-labelledby="h-0"><span class="eyebrow">01 · At work · When ChatGPT came out</span><h3 id="h-0">I rewrote prompts until the copy was usable</h3><p class="note">I tried it on work I already knew: writing marketing copy. I kept rewriting prompts until they gave me something I could actually use.</p></article><article class="story" data-i="1" style="--c:#1E8A68" aria-labelledby="h-1"><span class="eyebrow">02 · Building</span><h3 id="h-1">I published a copywriting prompt pack</h3><p class="hop"><span class="k">Carried</span>I started writing the prompts down</p><p class="note">Writing the prompts down made it easier to repeat what worked and share it.</p><p class="proof"><a href="https://5183950770212.gumroad.com/l/itrqe">80+ Copywriting Prompts</a></p></article><article class="story" data-i="2" style="--c:#1E8A68" aria-labelledby="h-2"><span class="eyebrow">03 · Building</span><h3 id="h-2">I made the work repeatable</h3><p class="hop"><span class="k">Carried</span>Written prompts became reusable GPTs with specific knowledge</p><p class="note">I moved beyond one-off chats into projects, custom GPTs and skills I could reuse: one checked an FAQ, another adapted content to Malaysia.</p><p class="proof"><a href="https://chatgpt.com/g/g-67751d71939481918c4eb67139e3ea7a-kampung-content">Kampung Content</a></p></article><article class="story" data-i="3" style="--c:#C4532B" aria-labelledby="h-3"><span class="eyebrow">04 · At home</span><h3 id="h-3">I built him an Arabic voice buddy</h3><p class="needline"><span class="k">Need</span>My son needed to practise Arabic</p><p class="hop"><span class="k">Carried</span>A focused AI assistant could become a voice tutor</p><p class="note">I built it around his Arabic practice. It was something he could talk to, make mistakes with, and even tell jokes to.</p></article><article class="story" data-i="4" style="--c:#1F6FA8" aria-labelledby="h-4"><span class="eyebrow">05 · At work</span><h3 id="h-4">I started with the customer&#x27;s question</h3><p class="hop"><span class="k">Carried</span>Reusable GPTs went into the FAQ check at work</p><p class="note">Customers were going to forums for answers about shipping and billing. I used AI with search and customer-service signals to find the questions we weren&#x27;t answering well, then built a five-part check for our answers.</p><p class="proof"><a href="https://chatgpt.com/g/g-wglLIih2f-faq-gpt-ai-powered-faq-content-optimizer">FAQ GPT</a></p></article><article class="story" data-i="5" style="--c:#1E8A68" aria-labelledby="h-5"><span class="eyebrow">06 · Building</span><h3 id="h-5">I built an independent commerce auditor</h3><p class="hop"><span class="k">Carried</span>Start from the question a shopper would actually ask</p><p class="note">Built around shoppers&#x27; real questions: When will it arrive? Can I return it?</p><p class="proof"><a href="https://chatgpt.com/g/g-68dbe38956908191bfe8dfaec5dd9dc4-agentic-commerce-auditor">Agentic Commerce Auditor</a></p></article><article class="story" data-i="6" style="--c:#9A4F86" aria-labelledby="h-6"><span class="eyebrow">07 · Learning</span><h3 id="h-6">I co-built a Malaysian address-correction model</h3><p class="hop"><span class="k">Carried</span>Building tools led to co-building a model</p><p class="note">A model to clean up Malaysian addresses, then a first try at computer vision.</p><p class="proof"><a href="https://huggingface.co/ramshafirdous/malaysian-address-corrector-lora">Address-correction model (co-authored with ramshafirdous)</a></p></article><article class="story" data-i="7" style="--c:#9A4F86" aria-labelledby="h-7"><span class="eyebrow">08 · Learning</span><h3 id="h-7">Building sent me back to maths</h3><p class="hop"><span class="k">Carried</span>I wanted to understand what the systems underneath were doing</p><p class="note">I&#x27;d failed calculus twice and thought I&#x27;d left advanced maths behind. This is what brought me back to probability.</p></article><article class="story" data-i="8" style="--c:#A86A0A" aria-labelledby="h-8"><span class="eyebrow">09 · Testing</span><h3 id="h-8">Then I tested what actually worked</h3><p class="hop"><span class="k">Carried</span>If I rely on an AI workflow, I want to know where it actually helps</p><p class="note">Do motivational phrases make model answers better? Across 2,460 generations in two experiments, I didn&#x27;t find a task-performance gain. Publishing that result mattered to me.</p><p class="proof"><a href="https://github.com/ychowdhrey/larger-than-life-prompts">Method, code and results</a></p></article><article class="story" data-i="9" style="--c:#9A4F86" aria-labelledby="h-9"><span class="eyebrow">Now / Next</span><h3 id="h-9">There&#x27;s more to build</h3><p class="hop"><span class="k">Next</span>The loop keeps going</p><p class="note">I want to go deeper on the maths and engineering, build better marketing tools, and share the experiments that show what works and what doesn&#x27;t.</p><p class="loopline">Learn → Experiment → Build → Repeat</p></article></div>
+      <nav class="stepper" aria-label="Move between stops">
+        <button type="button" class="prev">← Previous</button>
+        <span class="count" aria-hidden="true"></span>
+        <button type="button" class="nextb">Next →</button>
+      </nav>
+    </div>
+  </section>
+
+  <footer><p>Yasir Chowdhrey · Independent projects and experiments. Family details kept private.</p><p><a href="https://github.com/ychowdhrey">github.com/ychowdhrey</a></p></footer>
+</div>
+<script>(function(){
+  document.documentElement.classList.add('js');
+  var btns=[].slice.call(document.querySelectorAll('.stopbtn'));
+  var stories=[].slice.call(document.querySelectorAll('.story'));
+  var prev=document.querySelector('.prev'), next=document.querySelector('.nextb'), count=document.querySelector('.count');
+  var cur=0;
+  function show(i, focus){
+    cur=Math.max(0,Math.min(stories.length-1,i));
+    stories.forEach(function(s,k){s.classList.toggle('on',k===cur);});
+    btns.forEach(function(b){var on=+b.dataset.i===cur;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');});
+    prev.disabled=cur===0; next.disabled=cur===stories.length-1;
+    count.textContent=(cur<9?(cur+1)+' / 9':'Next');
+    if(focus) btns[cur].focus();
+  }
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){show(+b.dataset.i);});
+    b.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'){e.preventDefault();show(cur+1,true);}
+      if(e.key==='ArrowLeft'){e.preventDefault();show(cur-1,true);}
+    });
+  });
+  prev.addEventListener('click',function(){show(cur-1);});
+  next.addEventListener('click',function(){show(cur+1);});
+  show(0);
+})();
+</script>
+</body>
+</html>
