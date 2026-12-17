@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Getting more AI-pilled every day · Yasir Chowdhrey, marketing leader who builds with AI</title>
-<meta name="description" content="Yasir Chowdhrey is a marketing leader in Malaysia who builds with AI: custom GPTs, agent skills for a live product, trained models and a published test of what actually works.">
+<meta name="description" content="Yasir Chowdhrey is a marketing leader in Malaysia who builds with AI. One habit (notice, write, reuse, build, test) spread from marketing copy to home, customer answers, independent products and published experiments.">
 <meta name="robots" content="index, follow">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://ychowdhrey.github.io/ai-journey/", "name": "Getting more AI-pilled every day", "mainEntity": {"@type": "Person", "name": "Yasir Chowdhrey", "description": "Marketing leader in Malaysia who builds with AI.", "homeLocation": {"@type": "Place", "name": "Malaysia"}, "knowsAbout": ["Marketing", "SEO", "Content strategy", "Email marketing", "Paid media", "Lead management", "Generative AI", "Custom GPTs"], "sameAs": ["https://www.linkedin.com/in/ychowdhrey", "https://github.com/ychowdhrey"]}}</script>
 <meta property="og:title" content="Getting more AI-pilled every day">
-<meta property="og:description" content="A marketing leader who builds with AI: how each new skill found a use somewhere else, across work, home, building and learning.">
+<meta property="og:description" content="How one habit (notice, write, reuse, build, test) spread from marketing copy to home, work and independent builds.">
 <link rel="canonical" href="https://ychowdhrey.github.io/ai-journey/">
 <meta property="og:url" content="https://ychowdhrey.github.io/ai-journey/">
 <meta property="og:type" content="website">
@@ -215,42 +215,167 @@ a.byline{text-decoration:none}
 @media screen and (max-width:1149px){.dj-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media screen and (max-width:640px){.dj-grid{grid-template-columns:1fr}}
 @media print{.dayjob{display:none}}
+
+/* ===== v2: rising skills map, featured work, independent builds ===== */
+.key{gap:8px 18px}
+.key .k-read{flex-basis:100%;font-family:var(--sans);font-size:13.5px;color:var(--ink-2)}
+.key li i[style]{width:12px;height:12px;border-radius:50%;border:0}
+.lane-name{color:var(--ink-2)}
+.ic{width:24px;height:24px;display:block}
+.stopbtn .dot{width:48px;height:48px;left:-24px;top:-24px}
+.stopbtn .dot .ic{width:26px;height:26px;color:var(--paper)}
+.stopbtn .dot .num{display:none}
+.stopbtn.next .dot{width:44px;height:44px;left:-22px;top:-22px;color:var(--ink)}
+.stopbtn.next .dot .ic{color:var(--ink);width:22px;height:22px}
+.above .lab{bottom:34px} .below .lab{top:34px}
+.lab{width:12.4cqw;left:-6.2cqw}
+.next .lab{width:12cqw;left:auto;right:-6px;top:32px}
+.lab .v{font-family:var(--mono);font-size:max(10px,.78cqw);font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--c);margin-bottom:1px}
+.next .lab .v{color:var(--ink-2)}
+.scene{display:flex;align-items:center;gap:12px;margin:6px 0 4px;font-family:var(--sans);font-size:13px;color:var(--ink-2)}
+.scene .ic{width:56px;height:56px;padding:13px;border-radius:50%;background:var(--c);color:var(--paper);flex:none}
+#stop-next .scene .ic{background:transparent;color:var(--ink);border:3px dotted var(--ink)}
+.proof .inner{color:var(--ink)} .proof .inner::after{content:" ↓"}
+.stage-line{font-family:var(--sans);font-size:13.5px;color:var(--ink-2);display:flex;gap:10px;align-items:center;margin:10px 0 0}
+@media (min-width:1150px), print{
+  .js .story.on>h3{grid-row:2}
+  .js .story.on>.scene{grid-column:1!important;grid-row:3 / span 9!important;align-self:start;flex-direction:column;align-items:flex-start}
+  .js .story.on>.scene .ic{width:72px;height:72px;padding:17px}
+}
+
+/* tags */
+.tags{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:10px 0 8px;font-family:var(--sans);font-size:12.5px;color:var(--ink-2)}
+.tag{font-family:var(--mono);font-size:10.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:2px 9px}
+.t-built{color:#1E6B50} .t-ran{color:#8A5A07} .t-proposed{color:var(--ink-2);border-style:dashed} .t-measured{color:#1F6FA8}
+
+/* sections */
+.kicker{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;margin:0 0 6px;color:var(--ink-2)}
+.featured,.builds{margin-top:46px;padding-top:24px;border-top:1px solid var(--ink)}
+.featured h2,.builds h2{font-family:var(--serif-d);font-weight:600;font-size:clamp(30px,3.6vw,46px);line-height:1.05;letter-spacing:-.01em;margin:0 0 8px}
+.sec-intro{font-size:18px;margin:0 0 22px;max-width:44em;color:#2A3150}
+.feat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.feat,.build{border-top:3px solid var(--c);padding-top:12px;min-width:0}
+.feat>.eyebrow,.build>.eyebrow{color:var(--c);font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;margin:0 0 4px}
+.feat h3,.build h3{font-family:var(--serif-d);font-weight:600;font-size:24px;line-height:1.15;margin:0 0 12px}
+.feat p,.build p,.sub p{font-family:var(--sans);font-size:15px;line-height:1.55;color:#2A3150;margin:0 0 10px}
+.feat .proof,.build .proof,.sub .proof{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;font-size:14px}
+.proof .aside{font-size:13px;color:var(--ink-2)}
+
+/* synthetic diagrams */
+.dia{background:rgba(27,35,64,.04);border:1px solid var(--rule);border-radius:10px;padding:16px;display:flex;flex-direction:column;align-items:center;gap:6px;margin:0 0 4px;font-family:var(--sans);font-size:13px}
+.dia .qcard{background:#fff;border:1px solid var(--ink);border-radius:10px 10px 10px 2px;padding:8px 12px;font-family:var(--serif);font-style:italic;font-size:15px;text-align:center;max-width:100%}
+.dia .arrow{color:var(--ink-2);line-height:1}
+.dia .step{border:1px solid var(--ink);border-radius:6px;padding:4px 12px;background:var(--paper)}
+.dia .step.ok{background:#1E8A68;border-color:#1E8A68;color:#fff}
+.dia .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.dia .chips span{border:1px solid var(--c);color:var(--c);border-radius:999px;padding:3px 10px;background:#fff}
+.dia .chips.five span{font-size:12px;padding:2px 8px}
+.dia .chips.outcome .g,.dia-row .g{border-color:#1E8A68;color:#1E6B50}
+.dia .chips.outcome .r{border-color:#A86A0A;color:#8A5A07}
+.dia .chips.outcome .f,.dia-row .f{border-color:#B23B2E;color:#B23B2E}
+.dia-row{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:6px 8px}
+.dia-row span{border:1px solid var(--ink);border-radius:6px;padding:3px 10px;background:var(--paper)}
+.dia-row i{font-style:normal;color:var(--ink-2)}
+.dia-row b{flex-basis:100%;height:0}
+
+/* more stories */
+.more{margin-top:34px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.more>summary{cursor:pointer;list-style:none;padding:16px 0;font-family:var(--serif-d);font-weight:600;font-size:22px;display:flex;align-items:baseline;gap:14px}
+.more>summary::-webkit-details-marker{display:none}
+.more>summary::before{content:"+";font-family:var(--mono);font-weight:500;width:22px;height:22px;border:1px solid var(--ink);border-radius:50%;display:inline-grid;place-items:center;font-size:14px;flex:none;transform:translateY(-2px)}
+.more[open]>summary::before{content:"–"}
+.more>summary span{font-family:var(--sans);font-weight:400;font-size:14px;color:var(--ink-2)}
+.more-grid{list-style:none;margin:0;padding:4px 0 18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 32px}
+.more-grid li{border-left:2px solid #1F6FA8;padding-left:14px}
+.more-grid h4{font-family:var(--serif-d);font-weight:600;font-size:18px;line-height:1.2;margin:0}
+.more-grid .tags{margin:6px 0}
+.more-grid p{font-family:var(--sans);font-size:14.5px;line-height:1.55;color:#2A3150;margin:0}
+.bridge{font-family:var(--sans);font-size:14.5px;color:var(--ink-2);border-top:1px dashed var(--rule);padding:12px 0 18px;margin:0}
+
+/* independent builds */
+.build.big{margin-bottom:34px}
+.sub-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:16px}
+.sub{border-left:1px solid var(--rule);padding-left:16px;min-width:0}
+.sub h4{font-family:var(--serif-d);font-weight:600;font-size:18px;line-height:1.2;margin:0}
+.sub .dia{margin:6px 0 10px;padding:12px}
+.spot{list-style:none;margin:0 0 10px;padding:0}
+.spot li{margin:0 0 8px;font-family:var(--sans);font-size:14.5px}
+.spot li span{display:block;color:#2A3150}
+.skills-all summary{font-family:var(--sans);font-size:14px;font-weight:600;cursor:pointer}
+.skills-all ul{list-style:none;padding:0;margin:8px 0 0;font-family:var(--sans);font-size:14px}
+.skills-all li{margin:0 0 6px}.skills-all li span{display:block;color:var(--ink-2)}
+.build-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.closing{margin-top:46px}
+.closing-copy{font-size:21px;line-height:1.5;max-width:36em}
+
+@media screen and (max-width:1149px){
+  .stopbtn .dot{width:26px;height:26px;left:-13px;top:-13px}
+  .stopbtn .dot .ic{display:none}
+  .stopbtn .dot .num{display:block}
+  .stopbtn.next .dot{width:22px;height:22px;left:-11px;top:-11px}
+  .stopbtn.next .dot .ic{display:block;width:12px;height:12px}
+  .feat-grid,.build-grid,.sub-grid,.more-grid{grid-template-columns:1fr}
+  .sub{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:12px}
+  .scene .ic{width:64px;height:64px;padding:15px}
+  .key .k-read{font-size:13px}
+}
+@media screen and (min-width:700px) and (max-width:1149px){
+  .feat-grid,.build-grid,.more-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media print{
+  .featured,.builds,.closing,.gpt-examples,.gpt-collection,.story .proof,.scene{display:none!important}
+  .key .k-read{font-size:9.5px}
+}
+
+.map{aspect-ratio:1400/790!important}
+@media screen and (max-width:1149px){.map{aspect-ratio:1400/800!important}}
+
+.journey .legend{display:none!important}
+
+@media print{
+  .map{width:50%!important;margin-top:14px!important}
+  .js .story.on{display:block!important}
+  .story .note~.note{display:none!important}
+  .stories{columns:4!important;column-gap:14px!important}
+  .story h3{font-size:10px!important}
+  .story .note{font-size:7.8px!important}
+  .deck{font-size:11px!important}
+  .stage-line{font-size:8px!important}.stage-line .tag{font-size:6.5px!important}
+}
+
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.scope{font-family:var(--sans);font-size:15px;line-height:1.5;color:#2A3150;margin:-4px 0 14px;max-width:40em}
+.bring{margin-top:44px;padding-top:22px;border-top:1px solid var(--ink)}
+.bring-list{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;counter-reset:b}
+.bring-list li{border-left:3px solid var(--ink);padding-left:16px;font-family:var(--sans);font-size:15px;line-height:1.5;color:#2A3150}
+.bring-list b{display:block;font-family:var(--serif-d);font-weight:600;font-size:23px;line-height:1.15;color:var(--ink);margin-bottom:6px}
+.bring-list span{display:block;margin-bottom:6px}
+.bring-list a{font-size:14px;color:var(--ink-2)} .bring-list a::after{content:" ↓"}
+@media screen and (max-width:1149px){.bring-list{grid-template-columns:1fr;gap:18px}.bring-list b{font-size:20px}}
+@media print{.bring{display:none}.scope{font-size:9.5px!important;margin:0 0 4px}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-draft" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="13" height="18" rx="1.5"/><path d="M8 8h7M8 11.5h7M8 15h4"/><path d="M4 20L20 5" stroke-width="1.6" opacity=".9"/></g></symbol><symbol id="i-pack" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h11a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6z"/><path d="M6 3v18M3.5 7H6M3.5 12H6M3.5 17H6"/><path d="M9.5 9l1.6 1.6L14.5 7"/><path d="M9.5 15h5"/></g></symbol><symbol id="i-voice" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3.5V15H4z"/><path d="M8 8.5v3M10.5 7v6M13 9v2"/><path d="M19.5 8v6M21.5 9.5v3"/></g></symbol><symbol id="i-status" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8l8.5-4 8.5 4v8.5L12 21l-8.5-4.5z"/><path d="M3.5 8L12 12.5 20.5 8M12 12.5V21"/><path d="M15.6 15.2a1.6 1.6 0 1 1 2.2 1.5c-.5.2-.6.5-.6 1"/></g></symbol><symbol id="i-bowl" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M6.5 12c0-3 2.4-5.5 5.5-5.5s5.5 2.5 5.5 5.5"/><path d="M15 6.5c1-2.2 3-3 5-2.5-.6 2-2.4 3.3-4.6 3"/></g></symbol><symbol id="i-flat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16"/><rect x="7.5" y="10" width="4" height="10"/><rect x="14" y="10" width="4" height="10"/><path d="M6.5 7.5h13" stroke-dasharray="2 2"/></g></symbol><symbol id="i-repeat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12a7 7 0 0 1 12-4.9L19 9"/><path d="M19 4.5V9h-4.5"/><path d="M19 12a7 7 0 0 1-12 4.9L5 15"/><path d="M5 19.5V15h4.5"/></g></symbol></defs></svg>
 <div class="page">
   <header class="masthead"><span class="byline">Yasir Chowdhrey</span><span class="byline dim mlinks"><a href="https://www.linkedin.com/in/ychowdhrey">LinkedIn ↗</a><a href="https://github.com/ychowdhrey">GitHub ↗</a></span></header>
   <section class="hero">
     <div><p class="role">Marketing leader who builds with AI · Malaysia</p>
     <h1>Getting more <em>AI-pilled</em> every day</h1></div>
     <div>
-      <p class="deck">I lead marketing across content, SEO, email, paid media and lead management, for B2B and B2C. I started writing prompts when ChatGPT came out; now I build the AI tools behind the work, and some of my own. Each time I learned something new, I found a use for it somewhere else.</p>
-      <ul class="key" aria-label="How to read the line">
-        <li><i class="k-solid"></i>A skill carried to the next stop</li>
-        <li><i class="k-need"></i>A need that pulled the line in</li>
-        <li><i class="k-dot"></i>Still going</li>
-      </ul>
+      <p class="deck">I started experimenting with AI when ChatGPT came out. At first, I was rewriting copy. Then I caught myself asking the same question everywhere: could I make this easier to learn, easier to use, or easier to get right? It took me from a prompt pack to a voice tutor at home, from customer questions to marketing tools, and from building those tools to testing them. I&#x27;m still getting more AI-pilled every day.</p><p class="scope">My day job spans brand, demand generation and marketing operations, for B2B and B2C customers. This page is about the habit that has changed how I do all three.</p>
+      <ul class="key" aria-label="How to read the line"><li class="k-read">The line climbs as I learned to do more: notice, write, reuse, build, test. Colours show where it happened.</li><li><i style="background:#1F6FA8"></i>At work</li><li><i style="background:#C4532B"></i>At home</li><li><i style="background:#1E8A68"></i>On my own</li><li><i style="background:#9A4F86"></i>Learning</li><li><i class="k-dot"></i>Repeat</li></ul>
     </div>
   </section>
-  <ul class="stats" aria-label="At a glance">
-    <li><a href="#marketing-tools"><b>24+</b><span>custom GPTs for work, home and fun</span></a></li>
-    <li><a href="#stop-2" data-stop="1"><b>80+</b><span>copywriting prompts published</span></a></li>
-    <li><a href="#ultratextgen"><b>8</b><span>agent skills for shipping a live product</span></a></li>
-    <li><a href="#models-and-data"><b>4</b><span>models and datasets</span></a></li>
-    <li><a href="#testing"><b>2,460</b><span>generations testing what works</span></a></li>
-  </ul>
+  
 
-  <section class="journey" aria-label="The relay: nine stops across five parts of life">
-    <p class="hint">Select a stop to read its story. <a href="#workbench">Explore the work</a>.</p>
-    <div class="map" role="group" aria-label="Stops on the line, in order">
-      <svg class="lines" viewBox="0 0 1400 668" aria-hidden="true" focusable="false"><line x1="150" y1="568" x2="1396" y2="568" stroke="#C4532B" stroke-opacity=".3" stroke-width="1.2"/><line x1="150" y1="454" x2="1396" y2="454" stroke="#1F6FA8" stroke-opacity=".3" stroke-width="1.2"/><line x1="150" y1="340" x2="1396" y2="340" stroke="#1E8A68" stroke-opacity=".3" stroke-width="1.2"/><line x1="150" y1="226" x2="1396" y2="226" stroke="#9A4F86" stroke-opacity=".3" stroke-width="1.2"/><line x1="150" y1="112" x2="1396" y2="112" stroke="#A86A0A" stroke-opacity=".3" stroke-width="1.2"/><path d="M210 454 C 277.0 454, 277.0 340, 344 340 M344 340 C 411.0 340, 411.0 340, 478 340 M478 340 C 612.0 340, 612.0 454, 746 454 M746 454 C 813.0 454, 813.0 340, 880 340 M880 340 C 947.0 340, 947.0 226, 1014 226 M1014 226 C 1081.0 226, 1081.0 226, 1148 226 M1148 226 C 1215.0 226, 1215.0 112, 1282 112" fill="none" stroke="#1B2340" stroke-width="3" stroke-linecap="round"/><path d="M478 340 C 545.0 340, 545.0 568, 612 568" fill="none" stroke="#1B2340" stroke-width="3" stroke-linecap="round"/><path d="M612 662 L612 594" fill="none" stroke="#C4532B" stroke-width="2.4" stroke-dasharray="7 6"/><path d="M605 602 L612 592 L619 602" fill="none" stroke="#C4532B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M1282 112 C 1334 112, 1326 226, 1358 226" fill="none" stroke="#1B2340" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 11"/><path d="M1362 217 L1374 226 L1362 235" fill="none" stroke="#1B2340" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span class="lane-name" style="top:85.030%;color:#C4532B">At home</span><span class="lane-name" style="top:67.964%;color:#1F6FA8">At work</span><span class="lane-name" style="top:50.898%;color:#1E8A68">Building</span><span class="lane-name" style="top:33.832%;color:#9A4F86">Learning</span><span class="lane-name" style="top:16.766%;color:#A86A0A">Testing</span>
-      <button type="button" class="stopbtn below" data-i="0" style="left:15.000%;top:67.964%;--c:#1F6FA8" aria-label="Stop 1, At work: Usable copy"><span class="dot">1</span><span class="lab" aria-hidden="true"><span class="t">Usable copy</span><span class="c">when ChatGPT came out</span></span></button><button type="button" class="stopbtn above tight" data-i="1" style="left:24.571%;top:50.898%;--c:#1E8A68" aria-label="Stop 2, Building: Prompt pack"><span class="dot">2</span><span class="lab" aria-hidden="true"><span class="t">Prompt pack</span><span class="c">carried: prompts written down</span></span></button><button type="button" class="stopbtn above tight" data-i="2" style="left:34.143%;top:50.898%;--c:#1E8A68" aria-label="Stop 3, Building: Custom GPTs"><span class="dot">3</span><span class="lab" aria-hidden="true"><span class="t">24+ GPTs</span><span class="c">carried: reusable, with built-in knowledge</span></span></button><button type="button" class="stopbtn right" data-i="3" style="left:43.714%;top:85.030%;--c:#C4532B" aria-label="Stop 4, At home: Arabic voice buddy"><span class="dot">4</span><span class="lab" aria-hidden="true"><span class="t">Arabic voice buddy</span><span class="nd">need: son practising Arabic</span><span class="c">carried: a focused assistant with one job</span></span></button><button type="button" class="stopbtn below wide" data-i="4" style="left:53.286%;top:67.964%;--c:#1F6FA8" aria-label="Stop 5, At work: FAQ answer check"><span class="dot">5</span><span class="lab" aria-hidden="true"><span class="t">FAQ answer check</span><span class="c">carried: GPTs for the FAQ check</span></span></button><button type="button" class="stopbtn below tight" data-i="5" style="left:62.857%;top:50.898%;--c:#1E8A68" aria-label="Stop 6, Building: Commerce auditor"><span class="dot">6</span><span class="lab" aria-hidden="true"><span class="t">Commerce auditor</span><span class="c">carried: start from the shopper&#x27;s question</span></span></button><button type="button" class="stopbtn above tight" data-i="6" style="left:72.429%;top:33.832%;--c:#9A4F86" aria-label="Stop 7, Learning: Address model, co-built"><span class="dot">7</span><span class="lab" aria-hidden="true"><span class="t">Address model, co-built</span><span class="c">carried: from tools to a model</span></span></button><button type="button" class="stopbtn above tight" data-i="7" style="left:82.000%;top:33.832%;--c:#9A4F86" aria-label="Stop 8, Learning: Back to probability"><span class="dot">8</span><span class="lab" aria-hidden="true"><span class="t">Back to probability</span><span class="c">carried: what&#x27;s underneath?</span></span></button><button type="button" class="stopbtn above wide" data-i="8" style="left:91.571%;top:16.766%;--c:#A86A0A" aria-label="Stop 9, Testing: Prompt test, 2,460 generations"><span class="dot">9</span><span class="lab" aria-hidden="true"><span class="t">Prompt test: 2,460 generations</span><span class="c">carried: does it actually help?</span></span></button><button type="button" class="stopbtn next" data-i="9" style="left:98.429%;top:33.832%;--c:#1B2340" aria-label="Next: there's more to build"><span class="dot"></span><span class="lab" aria-hidden="true"><span class="t">There's more to build</span><span class="c">learn → experiment → build → repeat</span></span></button>
-    </div>
-    <ul class="legend" aria-label="Lanes"><li><i style="background:#C4532B"></i>At home</li><li><i style="background:#1F6FA8"></i>At work</li><li><i style="background:#1E8A68"></i>Building</li><li><i style="background:#9A4F86"></i>Learning</li><li><i style="background:#A86A0A"></i>Testing</li></ul>
+  <section class="journey" aria-label="The journey: six scenes, rising from noticing to testing">
+    <p class="hint">Select a scene to read it, or use the arrow keys. <a href="#featured">Skip to featured work</a>.</p>
+    <div class="map" role="group" aria-label="Scenes on the line, in order"><svg class="lines" viewBox="0 0 1400 790" aria-hidden="true" focusable="false"><line x1="140" y1="620" x2="1396" y2="620" stroke="#1B2340" stroke-opacity=".13" stroke-width="1.2"/><line x1="140" y1="505" x2="1396" y2="505" stroke="#1B2340" stroke-opacity=".13" stroke-width="1.2"/><line x1="140" y1="390" x2="1396" y2="390" stroke="#1B2340" stroke-opacity=".13" stroke-width="1.2"/><line x1="140" y1="275" x2="1396" y2="275" stroke="#1B2340" stroke-opacity=".13" stroke-width="1.2"/><line x1="140" y1="160" x2="1396" y2="160" stroke="#1B2340" stroke-opacity=".13" stroke-width="1.2"/><path d="M230 620 C 322.5 620, 322.5 505, 415 505 M415 505 C 507.5 505, 507.5 390, 600 390 M600 390 C 692.5 390, 692.5 275, 785 275 M785 275 C 877.5 275, 877.5 275, 970 275 M970 275 C 1062.5 275, 1062.5 160, 1155 160" fill="none" stroke="#1B2340" stroke-width="3" stroke-linecap="round"/><path d="M1155 160 C 1250 160, 1245 620, 1315 620" fill="none" stroke="#1B2340" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 11"/></svg><span class="lane-name" style="top:78.481%">Notice</span><span class="lane-name" style="top:63.924%">Write</span><span class="lane-name" style="top:49.367%">Reuse</span><span class="lane-name" style="top:34.810%">Build</span><span class="lane-name" style="top:20.253%">Test</span><button type="button" class="stopbtn below" data-i="0" style="left:16.429%;top:78.481%;--c:#1F6FA8" aria-label="Stop 1, Notice, At work: Wrestling with first drafts"><span class="dot"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-draft"/></svg><span class="num">1</span></span><span class="lab" aria-hidden="true"><span class="v">Notice</span><span class="t">Wrestling with first drafts</span><span class="c">I kept changing prompts until the copy was usable.</span></span></button><button type="button" class="stopbtn below" data-i="1" style="left:29.643%;top:63.924%;--c:#1E8A68" aria-label="Stop 2, Write, On my own: Writing down what worked"><span class="dot"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-pack"/></svg><span class="num">2</span></span><span class="lab" aria-hidden="true"><span class="v">Write</span><span class="t">Writing down what worked</span><span class="c">The prompts that worked became a pack I could share.</span></span></button><button type="button" class="stopbtn below" data-i="2" style="left:42.857%;top:49.367%;--c:#C4532B" aria-label="Stop 3, Reuse, At home: An Arabic voice buddy"><span class="dot"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-voice"/></svg><span class="num">3</span></span><span class="lab" aria-hidden="true"><span class="v">Reuse</span><span class="t">An Arabic voice buddy</span><span class="c">A GPT with one job became a tutor my son could talk to.</span></span></button><button type="button" class="stopbtn below" data-i="3" style="left:56.071%;top:34.810%;--c:#1F6FA8" aria-label="Stop 4, Build, At work: A customer stuck on a status"><span class="dot"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-status"/></svg><span class="num">4</span></span><span class="lab" aria-hidden="true"><span class="v">Build</span><span class="t">A customer stuck on a status</span><span class="c">The label said something changed, not what to do next.</span></span></button><button type="button" class="stopbtn below" data-i="4" style="left:69.286%;top:34.810%;--c:#9A4F86" aria-label="Stop 5, Build, Learning: It kept saying nasi lemak"><span class="dot"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-bowl"/></svg><span class="num">5</span></span><span class="lab" aria-hidden="true"><span class="v">Build</span><span class="t">It kept saying nasi lemak</span><span class="c">Better examples, not a cleverer prompt.</span></span></button><button type="button" class="stopbtn above" data-i="5" style="left:82.500%;top:20.253%;--c:#1E8A68" aria-label="Stop 6, Test, On my own: The test that found no gain"><span class="dot"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-flat"/></svg><span class="num">6</span></span><span class="lab" aria-hidden="true"><span class="v">Test</span><span class="t">The test that found no gain</span><span class="c">2,460 responses, no demonstrated improvement.</span></span></button><button type="button" class="stopbtn next" data-i="6" style="left:96.071%;top:78.481%;--c:#1B2340" aria-label="Repeat: the next experiments"><span class="dot"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-repeat"/></svg></span><span class="lab" aria-hidden="true"><span class="v">Repeat</span><span class="t">Still getting more AI-pilled</span><span class="c">Every build shows me something new to learn.</span></span></button></div>
+    <ul class="legend" aria-label="Where it happened"><li><i style="background:#1F6FA8"></i>At work</li><li><i style="background:#C4532B"></i>At home</li><li><i style="background:#1E8A68"></i>On my own</li><li><i style="background:#9A4F86"></i>Learning</li></ul>
     <div class="panel">
-      <div class="stories" aria-live="polite"><article class="story" id="stop-1" data-i="0" style="--c:#1F6FA8" aria-labelledby="h-0"><span class="eyebrow">01 · At work · When ChatGPT came out</span><h3 id="h-0">I rewrote prompts until the copy was usable</h3><p class="note">I tried it on work I already knew: writing marketing copy. I kept rewriting prompts until they gave me something I could actually use.</p></article><article class="story" id="stop-2" data-i="1" style="--c:#1E8A68" aria-labelledby="h-1"><span class="eyebrow">02 · Building</span><h3 id="h-1">I published a copywriting prompt pack</h3><p class="hop"><span class="k">Carried</span>I started writing the prompts down</p><p class="note">Writing the prompts down made it easier to repeat what worked and share it.</p><p class="proof"><a href="https://5183950770212.gumroad.com/l/itrqe">80+ Copywriting Prompts</a></p></article><article class="story" id="stop-3" data-i="2" style="--c:#1E8A68" aria-labelledby="h-2"><span class="eyebrow">03 · Building</span><h3 id="h-2">I’ve built 24+ custom GPTs</h3><p class="hop"><span class="k">Carried</span>One-off prompts became tools I could use again</p><p class="note">Once I learned to give a GPT a clear job and the right context, I started building them for whatever came up at work or at home, and sometimes just for fun.</p><ul class="gpt-examples" aria-label="Custom GPT examples"><li><strong>Work</strong> <a href="https://chatgpt.com/g/g-wglLIih2f-faq-gpt-ai-powered-faq-content-optimizer">FAQ Samurai</a> · checks whether customer answers are clear and useful.</li><li><strong>Parenting</strong> <a href="https://chatgpt.com/g/g-67b9724d1b5c8191bdd44b3d4fc2dad4-kidspark-gpt">KidSpark</a> · suggests kids’ activities based on their interests and what’s on hand.</li><li><strong>Fun</strong> <a href="https://chatgpt.com/g/g-67e2f3f6a3b48191aa6963f432c0bcc4-friends">FRIENDS</a> · rewrites text in the style of a character from the show.</li></ul><p class="note">I also turned recurring work on UltraTextGen into <a href="#ultratextgen">reusable skills for shipping the product</a>.</p><details class="gpt-collection"><summary>Explore the other public GPTs</summary><ul><li><a href="https://chatgpt.com/g/g-68dbe38956908191bfe8dfaec5dd9dc4-agentic-commerce-auditor">Agentic Commerce Auditor</a></li><li><a href="https://chatgpt.com/g/g-RwCWO6s53-rank-samurai">Rank Samurai</a></li><li><a href="https://chatgpt.com/g/g-67751d71939481918c4eb67139e3ea7a-kampung-content">Kampung Content</a></li><li><a href="https://chatgpt.com/g/g-6948b334fcd08191b53abf856294406b-grounded-executive-email-engine">Grounded Executive Email Engine</a></li><li><a href="https://chatgpt.com/g/g-6899a234140481918b407a6f7c148e26-pump-up-my-ppt">Pump up my PPT</a></li><li><a href="https://chatgpt.com/g/g-67d86869ec708191aa8debff22f4f762-linked">Linked</a></li><li><a href="https://chatgpt.com/g/g-67b98d93a2e4819192cfdc2eaf10c746-linked-education-section">Linked, Education Section</a></li><li><a href="https://chatgpt.com/g/g-68dcb20893b08191b16d76e4497810c9-pre-investment-analyst">Pre Investment Analyst</a></li></ul></details></article><article class="story" id="stop-4" data-i="3" style="--c:#C4532B" aria-labelledby="h-3"><span class="eyebrow">04 · At home</span><h3 id="h-3">I built him an Arabic voice buddy</h3><p class="needline"><span class="k">Need</span>My son needed to practise Arabic</p><p class="hop"><span class="k">Carried</span>A focused AI assistant could become a voice tutor</p><p class="note">I built it around his Arabic practice. It was something he could talk to, make mistakes with, and even tell jokes to.</p><p class="note">Since then, home is where I try new formats first: <a href="#at-home">a maths game and a narrated story</a>.</p></article><article class="story" id="stop-5" data-i="4" style="--c:#1F6FA8" aria-labelledby="h-4"><span class="eyebrow">05 · At work</span><h3 id="h-4">I started with the customer&#x27;s question</h3><p class="hop"><span class="k">Carried</span>Reusable GPTs went into the FAQ check at work</p><p class="note">Customers were going to forums for answers about shipping and billing. I used AI with search and customer-service signals to find the questions we weren&#x27;t answering well, then built a five-part check for our answers.</p><p class="proof"><a href="https://chatgpt.com/g/g-wglLIih2f-faq-gpt-ai-powered-faq-content-optimizer">FAQ Samurai</a></p></article><article class="story" id="stop-6" data-i="5" style="--c:#1E8A68" aria-labelledby="h-5"><span class="eyebrow">06 · Building</span><h3 id="h-5">I built an independent commerce auditor</h3><p class="hop"><span class="k">Carried</span>Start from the question a shopper would actually ask</p><p class="note">Built around shoppers&#x27; real questions: When will it arrive? Can I return it?</p><p class="proof"><a href="https://chatgpt.com/g/g-68dbe38956908191bfe8dfaec5dd9dc4-agentic-commerce-auditor">Agentic Commerce Auditor</a></p></article><article class="story" id="stop-7" data-i="6" style="--c:#9A4F86" aria-labelledby="h-6"><span class="eyebrow">07 · Learning</span><h3 id="h-6">I co-built a Malaysian address-correction model</h3><p class="hop"><span class="k">Carried</span>Building tools led to co-building a model</p><p class="note">A model to clean up Malaysian addresses, then a first try at computer vision.</p><p class="note">See the <a href="#models-and-data">Roboflow models and Hugging Face datasets</a> behind this step.</p><p class="proof"><a href="https://huggingface.co/ramshafirdous/malaysian-address-corrector-lora">Address-correction model, co-built with Ramsha Firdous</a></p></article><article class="story" id="stop-8" data-i="7" style="--c:#9A4F86" aria-labelledby="h-7"><span class="eyebrow">08 · Learning</span><h3 id="h-7">Building sent me back to maths</h3><p class="hop"><span class="k">Carried</span>I wanted to understand what the systems underneath were doing</p><p class="note">I&#x27;d failed calculus twice and thought I&#x27;d left advanced maths behind. This is what brought me back to probability.</p></article><article class="story" id="stop-9" data-i="8" style="--c:#A86A0A" aria-labelledby="h-8"><span class="eyebrow">09 · Testing</span><h3 id="h-8">Then I tested what actually worked</h3><p class="hop"><span class="k">Carried</span>If I rely on an AI workflow, I want to know where it actually helps</p><p class="note">Do motivational phrases make model answers better? Across 2,460 generations in two experiments, I didn&#x27;t find a task-performance gain. Publishing that result mattered to me.</p><p class="proof"><a href="https://github.com/ychowdhrey/larger-than-life-prompts">Method, code and results</a></p></article><article class="story" id="stop-10" data-i="9" style="--c:#9A4F86" aria-labelledby="h-9"><span class="eyebrow">Now / Next</span><h3 id="h-9">There&#x27;s more to build</h3><p class="hop"><span class="k">Next</span>The loop keeps going</p><p class="note">I want to go deeper on the maths and engineering, build better marketing tools, and share the experiments that show what works and what doesn&#x27;t.</p><p class="loopline">Learn → Experiment → Build → Repeat</p></article></div>
-      <nav class="stepper" aria-label="Move between stops">
+      <div class="stories" aria-live="polite"><article class="story" id="stop-1" data-i="0" style="--c:#1F6FA8" aria-labelledby="h-0"><span class="eyebrow">01 · Notice · At work · When ChatGPT came out</span><h3 id="h-0">I started with something I knew well</h3><div class="scene" aria-hidden="true"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-draft"/></svg><span>Wrestling with first drafts</span></div><p class="note">When ChatGPT came out, I tried it on work I already knew: writing marketing copy. I kept changing the prompts until the drafts were actually usable, and started noticing what made the difference.</p></article><article class="story" id="stop-2" data-i="1" style="--c:#1E8A68" aria-labelledby="h-1"><span class="eyebrow">02 · Write · On my own</span><h3 id="h-1">I wrote down what worked, and shared it</h3><div class="scene" aria-hidden="true"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-pack"/></svg><span>Writing down what worked</span></div><p class="note">Writing the prompts down made it easier to repeat what worked. The first thing I published was a copywriting prompt pack.</p><p class="proof"><a href="https://5183950770212.gumroad.com/l/itrqe">80+ Copywriting Prompts</a></p></article><article class="story" id="stop-3" data-i="2" style="--c:#C4532B" aria-labelledby="h-2"><span class="eyebrow">03 · Reuse · At home</span><h3 id="h-2">I built small tools for practice, play and work</h3><div class="scene" aria-hidden="true"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-voice"/></svg><span>An Arabic voice buddy</span></div><p class="note">At home, I wanted Arabic practice to feel like a conversation, with room for mistakes and jokes. I built a voice buddy. I kept experimenting with the format: a maths game about turning in space, and a narrated story.</p><p class="note">At work or for fun, the same habit turned into GPTs for reviewing answers, adapting content for Malaysia, finding an activity for a child, or trying on the voice of a sitcom character. I&#x27;ve documented 24 so far.</p><ul class="gpt-examples" aria-label="Custom GPT examples"><li><strong>Work</strong> <a href="https://chatgpt.com/g/g-wglLIih2f-faq-gpt-ai-powered-faq-content-optimizer">FAQ GPT</a> · checks whether customer answers are clear and useful.</li><li><strong>Parenting</strong> <a href="https://chatgpt.com/g/g-67b9724d1b5c8191bdd44b3d4fc2dad4-kidspark-gpt">KidSpark</a> · suggests kids’ activities based on their interests and what’s on hand.</li><li><strong>Fun</strong> <a href="https://chatgpt.com/g/g-67e2f3f6a3b48191aa6963f432c0bcc4-friends">FRIENDS</a> · rewrites text in the style of a character from the show.</li></ul><details class="gpt-collection"><summary>Explore the other public GPTs</summary><ul><li><a href="https://chatgpt.com/g/g-68dbe38956908191bfe8dfaec5dd9dc4-agentic-commerce-auditor">Agentic Commerce Auditor</a></li><li><a href="https://chatgpt.com/g/g-RwCWO6s53-rank-samurai">Rank Samurai</a></li><li><a href="https://chatgpt.com/g/g-67751d71939481918c4eb67139e3ea7a-kampung-content">Kampung Content</a></li><li><a href="https://chatgpt.com/g/g-6948b334fcd08191b53abf856294406b-grounded-executive-email-engine">Grounded Executive Email Engine</a></li><li><a href="https://chatgpt.com/g/g-6899a234140481918b407a6f7c148e26-pump-up-my-ppt">Pump up my PPT</a></li><li><a href="https://chatgpt.com/g/g-67d86869ec708191aa8debff22f4f762-linked">Linked</a></li><li><a href="https://chatgpt.com/g/g-67b98d93a2e4819192cfdc2eaf10c746-linked-education-section">Linked, Education Section</a></li><li><a href="https://chatgpt.com/g/g-68dcb20893b08191b16d76e4497810c9-pre-investment-analyst">Pre Investment Analyst</a></li></ul></details></article><article class="story" id="stop-4" data-i="3" style="--c:#1F6FA8" aria-labelledby="h-3"><span class="eyebrow">04 · Build · At work</span><h3 id="h-3">A status that didn&#x27;t say what to do next</h3><div class="scene" aria-hidden="true"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-status"/></svg><span>A customer stuck on a status</span></div><p class="note">People were going to forums to find out what a tracking status actually meant. We used search, forum and support signals to find those gaps, wrote clearer explainers, and I turned our editorial standard into a five-part AI check. Writers still decided what to say.</p><p class="proof"><a class="inner" href="#customer-answers">How the five-part check works</a></p></article><article class="story" id="stop-5" data-i="4" style="--c:#9A4F86" aria-labelledby="h-4"><span class="eyebrow">05 · Build · Learning</span><h3 id="h-4">AI kept calling Malaysian food nasi lemak</h3><div class="scene" aria-hidden="true"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-bowl"/></svg><span>It kept saying nasi lemak</span></div><p class="note">When I tried identifying Malaysian food with AI, it kept coming back with nasi lemak. I wanted to see what might change if I started with better examples, so I labelled a small image dataset with dishes I knew, including murtabak and lemang. It taught me to look at the data before assuming I needed a cleverer prompt.</p><p class="proof"><a href="https://huggingface.co/datasets/ychwodhrey/malaysian-cuisine">Malaysian Cuisine Image Dataset</a><a class="inner" href="#local-data">More local-data projects</a></p></article><article class="story" id="stop-6" data-i="5" style="--c:#1E8A68" aria-labelledby="h-5"><span class="eyebrow">06 · Test · On my own</span><h3 id="h-5">I tested a prompting belief I could have kept repeating</h3><div class="scene" aria-hidden="true"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-flat"/></svg><span>The test that found no gain</span></div><p class="note">Does adding motivational language make an AI answer better? I ran two experiments, generated 2,460 responses, and didn&#x27;t find a demonstrated improvement in task performance. I published the methods and the result.</p><p class="note">That matters to me because longer or more convincing answers can feel better before you&#x27;ve checked whether they do the job.</p><p class="proof"><a href="https://github.com/ychowdhrey/larger-than-life-prompts">Method, code and results</a></p></article><article class="story" id="stop-next" data-i="6" style="--c:#1B2340" aria-labelledby="h-r"><span class="eyebrow">Repeat · Now / Next</span><h3 id="h-r">The next experiments</h3><div class="scene" aria-hidden="true"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-repeat"/></svg><span>Learn → Experiment → Build → Repeat</span></div><p class="note">I want to build marketing tools that someone else can run and judge. I&#x27;m interested in marketing MCPs, better evaluation sets, and a way to test whether nostalgic cues make a campaign concept stronger before it goes live.</p><p class="stage-line"><span class="tag t-proposed">Proposed</span>Direction, not shipped work.</p></article></div>
+      <nav class="stepper" aria-label="Move between scenes">
         <button type="button" class="prev">← Previous</button>
         <span class="count" aria-hidden="true"></span>
         <button type="button" class="nextb">Next →</button>
@@ -258,44 +383,142 @@ a.byline{text-decoration:none}
     </div>
   </section>
 
-  <section class="lessons" aria-labelledby="lessons-title"><h2 id="lessons-title">What the line taught me</h2><ol>
-<li style="--c:#1E8A68"><b>Write down what works.</b><span>A prompt I could repeat became a pack, then 24+ GPTs, then skills that ship a product.</span></li>
-<li style="--c:#1F6FA8"><b>Start from the customer's question.</b><span>Not the channel or the tool: the question people are already asking, and whether we answer it well.</span></li>
-<li style="--c:#A86A0A"><b>Test before you trust.</b><span>If a workflow is going to carry real work, I want evidence it helps. Sometimes the answer is no.</span></li>
-</ol></section>
-<section class="work-proof" id="workbench" aria-labelledby="workbench-title">
-<p class="eyebrow">Proof of work</p><h2 id="workbench-title">What the journey turned into</h2>
-<p class="work-intro">Most of it started with a marketing problem: answering customers better, adapting content for Malaysia, checking what shoppers actually ask. Then the tools got more serious: a live product, trained models and a test of what really works.</p>
-<div class="dayjob" id="day-job" style="--c:#1F6FA8"><p class="eyebrow">At work · the day job</p><h3>Where it shows up in my marketing work</h3>
-<p class="dj-intro">At a global logistics brand in Malaysia, AI is part of how the marketing gets planned, written and checked.</p>
-<ul class="dj-grid">
-<li><b>Answer-engine visibility (AEO)</b><span>Tracking how often AI assistants cite the brand against competitors, which content earns or loses those citations, and which pages to fix first.</span></li>
-<li><b>Content built from customer questions</b><span>Mining forums and thousands of customer messages for the questions our pages weren't answering, such as fees, customs holds and duty disputes, then mapping each gap to an article.</span></li>
-<li><b>Audits that became repeatable skills</b><span>Intent-gap, certainty-gap and forum-signal audits, written down as skills so a content review runs the same way every time.</span></li>
-<li><b>Site architecture at scale</b><span>An automated internal-linking audit across about 700 pages, combining Search Console and Semrush data.</span></li>
-<li><b>Regulation, explained for sellers</b><span>A hub guide to the 2026 EU customs changes for Malaysian online sellers, with verified facts, an FAQ and social carousels.</span></li>
-<li><b>AI in campaign creative</b><span>AI-generated imagery for a heavyweight air-freight campaign, and an original song made with Suno for an internal campaign.</span></li>
-</ul></div>
-<div class="work-grid">
-<article class="work-project" id="marketing-tools" style="--c:#1F6FA8"><p class="eyebrow">At work · marketing tools</p><h3>Tools for the marketing itself</h3>
-<ul><li><a href="https://chatgpt.com/g/g-wglLIih2f-faq-gpt-ai-powered-faq-content-optimizer">FAQ Samurai</a><span>Checks whether customer answers are clear and useful.</span></li><li><a href="https://chatgpt.com/g/g-68dbe38956908191bfe8dfaec5dd9dc4-agentic-commerce-auditor">Agentic Commerce Auditor</a><span>Audits a store against the questions shoppers actually ask: when will it arrive, can I return it?</span></li><li><a href="https://chatgpt.com/g/g-67751d71939481918c4eb67139e3ea7a-kampung-content">Kampung Content</a><span>Adapts content for a Malaysian audience.</span></li><li><a href="https://5183950770212.gumroad.com/l/itrqe">80+ Copywriting Prompts</a><span>The prompt pack where it started.</span></li></ul>
-<p class="earlier"><span>Also built</span><a href="https://chatgpt.com/g/g-RwCWO6s53-rank-samurai">Rank Samurai</a> · <a href="https://chatgpt.com/g/g-6948b334fcd08191b53abf856294406b-grounded-executive-email-engine">Grounded Executive Email Engine</a> · <a href="https://chatgpt.com/g/g-6899a234140481918b407a6f7c148e26-pump-up-my-ppt">Pump up my PPT</a> · <a href="https://chatgpt.com/g/g-67d86869ec708191aa8debff22f4f762-linked">Linked</a></p></article>
-<article class="work-project" id="ultratextgen" style="--c:#1E8A68"><p class="eyebrow">Building · live product</p><h3>UltraTextGen</h3>
-<p>A free tool that turns plain text into 90+ copy-and-paste Unicode styles for bios, captions and headlines, with the site in 30+ languages.</p><p>Running a multilingual product gave me a reason to make the work repeatable. I turned tasks like shipping a new page, translating a batch and checking a release into instructions coding agents can follow.</p>
-<p class="work-links"><a href="https://ultratextgen.com/">Try UltraTextGen</a><a href="https://github.com/ychowdhrey/ultratextgen">Public code</a></p>
-<details><summary>Explore eight UltraTextGen skills</summary><ul><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/steward">Steward</a><span>Plan changes and run the right checks.</span></li><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/ship-page">Ship Page</a><span>Take a search-led page from brief to release.</span></li><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/locale-batch">Locale Batch</a><span>Translate and validate pages across locales.</span></li><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/build-a-gate">Build a Gate</a><span>Turn recurring failures into automated checks.</span></li><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/page-art">Page Art</a><span>Generate page illustrations and share images.</span></li><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/add-unicode-style">Add Unicode Style</a><span>Add and verify a text style.</span></li><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/printables-surface">Printables Surface</a><span>Build and test printable previews and exports.</span></li><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/editorial-remediation">Editorial Remediation</a><span>Improve copy and check it against editorial standards.</span></li></ul></details></article>
-<article class="work-project" id="models-and-data" style="--c:#9A4F86"><p class="eyebrow">Learning · models and data</p><h3>Learning by training models</h3>
-<ul><li><a href="https://universe.roboflow.com/ychowdhrey/conveyable-or-not-lhaif">Conveyable or Not</a><span>A Roboflow prototype for classifying parcels by whether they can go on a conveyor.</span></li><li><a href="https://universe.roboflow.com/ychowdhrey/pakistan-license-plates-rnid2">Pakistan License Plates</a><span>A Roboflow object-detection project for identifying regions on a plate.</span></li><li><a href="https://huggingface.co/ramshafirdous/malaysian-address-corrector-lora">Malaysian Address Corrector</a><span>A LoRA model I co-built with Ramsha Firdous to standardise Malaysian addresses.</span></li><li><a href="https://huggingface.co/datasets/ychwodhrey/malaysian-cuisine">Malaysian Cuisine Image Dataset</a><span>A labelled dataset for experimenting with food image classification.</span></li></ul></article>
-<article class="work-project" id="testing" style="--c:#A86A0A"><p class="eyebrow">Testing · experiments</p><h3>Checking what actually works</h3>
-<ul><li><a href="https://github.com/ychowdhrey/larger-than-life-prompts">Larger Than Life Prompts</a><span>A reproducible test of motivational phrasing: 2,460 generations and no demonstrated task-performance gain.</span></li></ul>
-<p class="earlier"><span>Earlier experiments</span><a href="https://github.com/ychowdhrey/PRONUNCED">PRONUNCED</a> · pronunciation-video workflows. <a href="https://github.com/ychowdhrey/seo-scripts">SEO Scripts</a> · search and site analysis. <a href="https://github.com/ychowdhrey/h1binsider">H1B Insider</a> · a data product built on public H-1B records.</p>
-<p class="work-links"><a href="https://github.com/ychowdhrey?tab=repositories">Browse all public GitHub repositories</a></p></article>
-<article class="work-project" id="at-home" style="--c:#C4532B"><p class="eyebrow">At home · every format</p><h3>Teaching with voice, games and stories</h3>
-<p>Home is where I try a new format first. If it holds a seven-year-old's attention, I've learned something about attention.</p>
-<ul><li><a href="#stop-4" data-stop="3">Arabic voice buddy</a><span>A voice tutor for Arabic practice he can talk to, make mistakes with and joke with.</span></li><li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7413598136868409344/">A maths game about turns</a><span>Quarter turns, half turns, clockwise and anticlockwise, taught as an astronaut adventure.</span></li><li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7310261701143117824/">A story, voiced with ElevenLabs</a><span>Written, illustrated and narrated for him.</span></li></ul></article>
+  
+<section class="bring" aria-labelledby="bring-title">
+  <p class="kicker">What I bring to a marketing team</p>
+  <h2 id="bring-title" class="sr-only">What I bring to a marketing team</h2>
+  <ol class="bring-list">
+    <li><b>Start from the customer's question.</b><span>Find what people are already asking, then make the answer easier to find, trust and act on.</span><a href="#featured">See three examples</a></li>
+    <li><b>Make good work repeatable.</b><span>When something works, I turn it into a prompt, a GPT, a skill or a check, so the team doesn't start from scratch.</span><a href="#ultratextgen">See the skills</a></li>
+    <li><b>Test before you trust.</b><span>Before relying on a new workflow, I check whether it actually helps, and I'll publish a result even when it comes back empty.</span><a href="#testing">See the test</a></li>
+  </ol>
+</section>
+<section class="featured" id="featured" aria-labelledby="featured-title">
+  <p class="kicker">Featured work</p>
+  <h2 id="featured-title">Three problems from my marketing work</h2>
+  <p class="sec-intro">Each one started with a customer question.</p>
+  <div class="feat-grid">
+    <article class="feat" id="ai-search" style="--c:#1F6FA8">
+      <p class="eyebrow">AI search</p>
+      <h3>I tested how AI recommends a provider</h3>
+      <div class="dia dia-q" role="img" aria-label="Example: a small business asks an AI assistant which provider to use; the answer is compared on tracking, integrations and support.">
+        <div class="qcard">“Which provider should my small business use?”</div>
+        <div class="arrow">↓</div>
+        <div class="chips"><span>Tracking</span><span>Integrations</span><span>Support</span></div>
+      </div>
+      <p class="tags"><span class="tag t-ran">Ran once</span><span class="who">Analysis and framework</span></p>
+      <p>I wanted to know what a small business would hear if it asked an AI assistant which logistics provider to use. I compared the recommendations and looked at how the answers discussed tracking, software integrations and support for small businesses.</p>
+      <p>I used the gaps as a starting point for a framework: make the information customers need to compare options easier to find, understand and reuse. It changed the question I ask about content: what would somebody still need to know before they could make a decision?</p>
+      <p class="proof"><a href="https://chatgpt.com/g/g-68dbe38956908191bfe8dfaec5dd9dc4-agentic-commerce-auditor">Agentic Commerce Auditor</a><span class="aside">An independent tool I built on the same idea, not part of this work</span></p>
+    </article>
+    <article class="feat" id="customer-answers" style="--c:#1F6FA8">
+      <p class="eyebrow">Customer answers</p>
+      <h3>I used AI to review the answer, not write it for us</h3>
+      <div class="dia dia-chain" role="img" aria-label="Example: a customer question, a human draft, five checks, then a clear next step.">
+        <div class="qcard">“What does this status mean?”</div>
+        <div class="arrow">↓</div>
+        <div class="step">Human draft</div>
+        <div class="arrow">↓</div>
+        <div class="chips five"><span>Certainty</span><span>Natural language</span><span>Search relevance</span><span>Readability</span><span>Conciseness</span></div>
+        <div class="arrow">↓</div>
+        <div class="step ok">Clear next step</div>
+      </div>
+      <p class="tags"><span class="tag t-built">Built</span><span class="who">With a team</span></p>
+      <p>People were going to forums to find out what a tracking status actually meant. A status label told them something had changed, but not what they should do next. We used search, forum and support signals to find those gaps, then wrote clearer explainers.</p>
+      <p>I turned our editorial standard into a five-part AI check: certainty, natural language, search relevance, readability and conciseness. Writers still decided what to say. The check gave them a consistent way to see which answers left the customer guessing.</p>
+      <p class="proof"><a href="https://chatgpt.com/g/g-wglLIih2f-faq-gpt-ai-powered-faq-content-optimizer">FAQ GPT</a><span class="aside">Originally FAQ Samurai: a public version of the check</span></p>
+    </article>
+    <article class="feat" id="conversion-paths" style="--c:#1F6FA8">
+      <p class="eyebrow">Conversion paths</p>
+      <h3>I checked what happens after someone clicks</h3>
+      <div class="dia dia-paths" role="img" aria-label="Example: each page's links, forms and buttons are sorted into good, retest or fix.">
+        <div class="step">Page</div>
+        <div class="arrow">↓</div>
+        <div class="chips"><span>Link</span><span>Form</span><span>Button</span></div>
+        <div class="arrow">↓</div>
+        <div class="chips outcome"><span class="g">Good</span><span class="r">Retest</span><span class="f">Fix</span></div>
+      </div>
+      <p class="tags"><span class="tag t-built">Built</span><span class="who">Audit for the team</span></p>
+      <p>A page can rank and still send a customer nowhere. I built a crawler to render hundreds of pages and check whether their calls to action led somewhere useful. It separated genuinely broken destinations from cases that needed another look, and I retested apparent failures before putting them on the fix list.</p>
+      <p>The result was an audit the team could act on: which pages had no next step, which next steps were broken, and what needed human review.</p>
+    </article>
+  </div>
 
-</div></section>
-<section class="cta" aria-labelledby="cta-title"><h2 id="cta-title">Building a marketing team that works this way?</h2><p>I’m always up for comparing notes with leaders and builders who care about both the craft and the tools.</p><p class="cta-links"><a href="https://www.linkedin.com/in/ychowdhrey">Connect on LinkedIn</a><a href="https://github.com/ychowdhrey">See the code on GitHub</a></p></section>
+  <details class="more">
+    <summary>More from my marketing work <span>9 short stories</span></summary>
+    <ul class="more-grid"><li><h4>I turned recurring content reviews into skills</h4><p class="tags"><span class="tag t-built">Built</span><span class="who">Documented review skills</span></p><p>When the same questions kept coming up in reviews, I wrote down the checks. Does the page answer what somebody actually searched for? Does the reader know what happens next? Is the same confusion showing up in forums? I turned those checks into reusable reviews so we could prioritise gaps instead of treating every page as a blank slate.</p></li><li><h4>I audited where useful pages should link to each other</h4><p class="tags"><span class="tag t-ran">Ran once</span><span class="who">Audit and method</span></p><p>I wanted to see whether a reader who landed on one helpful page could find the next answer. I combined search-performance data with page and link data to review internal-link opportunities across hundreds of pages. That gave me a way to choose which gaps to fix first rather than adding links indiscriminately.</p></li><li><h4>I made a regulatory change easier to act on</h4><p class="tags"><span class="tag t-built">Built</span><span class="who">With a team</span></p><p>When customs rules changed, a small seller needed to know which orders were affected and what to do next. We organised verified guidance into a central guide, common questions and shorter social explainers. Each format had a different job, but the underlying facts needed to agree.</p></li><li><h4>I took customer feedback beyond the social inbox</h4><p class="tags"><span class="tag t-built">Built</span><span class="who">With a team</span></p><p>Many useful complaints and questions never make it into a survey. I brought recurring signals from social, search and other digital touchpoints into customer-experience discussions. We could see which problems we could fix locally and which needed a platform change.</p></li><li><h4>I separated the first purchase from the second</h4><p class="tags"><span class="tag t-built">Built</span><span class="who">With a team</span></p><p>A customer who has never used a service needs a different nudge from someone who tried it once and didn&#x27;t return. We used those stages to shape different follow-ups and tied them to sales outreach. That gave the teams a shared way to act on customer progress rather than sending the same message to everyone.</p></li><li><h4>I looked at local search from the counter backwards</h4><p class="tags"><span class="tag t-ran">Ran once</span><span class="who">Analysis</span></p><p>When someone searches for a service nearby, they want to know where to go and what they can do there. I used local rank mapping to see where outlets were hard to find and where better listings could make the next step clearer.</p></li><li><h4>I brought self-service into a familiar chat</h4><p class="tags"><span class="tag t-built">Built</span><span class="who">With a team</span></p><p>A customer shouldn&#x27;t have to learn a new interface just to manage a shipment. I helped bring shipment self-service into WhatsApp so customers could start from a channel they already used.</p></li><li><h4>I designed retail follow-up around visit frequency</h4><p class="tags"><span class="tag t-proposed">Proposed</span><span class="who">Design proposal</span></p><p>I sketched different customer journeys for someone who walks in once and someone who comes back regularly. The idea was to ask for less data upfront, then make follow-up more relevant as the relationship developed.</p></li><li><h4>I tried AI in the creative brief, too</h4><p class="tags"><span class="tag t-built">Built</span><span class="who">Personal experiments</span></p><p>I volunteered to create AI-generated imagery for a work project, and I separately tried making a song with Suno. They were small ways to learn what a new medium could add to a brief.</p></li></ul>
+    <p class="bridge"><b>Before generative AI.</b> I was already looking for a better signal. Instead of relying only on surveys, I used storefront technology to identify businesses likely to be selling online and make the research more useful to commercial teams.</p>
+  </details>
+</section>
+
+<section class="builds" id="workbench" aria-labelledby="builds-title">
+  <p class="kicker">Independent builds</p>
+  <h2 id="builds-title">Built on my own</h2>
+  <p class="sec-intro">Side projects, products and experiments outside my day job. Some were built with collaborators, credited below.</p>
+  <article class="build big" id="ultratextgen" style="--c:#1E8A68">
+    <p class="eyebrow">Live product</p>
+    <h3>UltraTextGen</h3>
+    <p>A free tool that turns plain text into 90+ copy-and-paste Unicode styles for bios, captions and headlines, with the site in 30+ languages.</p>
+    <p class="work-links"><a href="https://ultratextgen.com/">Try UltraTextGen</a><a href="https://github.com/ychowdhrey/ultratextgen">Public code</a></p>
+    <div class="sub-grid">
+      <div class="sub">
+        <h4>I automated publishing and tested what happened on a repeat run</h4>
+        <p class="tags"><span class="tag t-ran">Ran once</span><span class="who">Live pilot, then a dry run</span></p>
+        <div class="dia dia-row" role="img" aria-label="Approval, publish, receipt. On a repeat run, the check stops before publishing again."><span>Approval</span><i>→</i><span>Publish</span><i>→</i><span class="g">Receipt</span><b></b><span>Repeat run</span><i>→</i><span class="f">Stop</span></div>
+        <p>We built a workflow that could publish an approved social post and leave a durable record of what happened. In one controlled production pilot, it published the approved post. Then we ran the duplicate-prevention check in dry-run mode and confirmed it stopped before publishing again. I wanted to know what had happened, even if I wasn't watching the run.</p>
+      </div>
+      <div class="sub">
+        <h4>I gave the product a memory</h4>
+        <p class="tags"><span class="tag t-built">Built</span><span class="who">Two workflows</span></p>
+        <p>I wanted to be able to look back at what really changed. The repo keeps weekly analytics snapshots, and a separate check I run by hand finds broken source links. One gives me a record I can revisit; the other helps me spot links a reader might no longer be able to use.</p>
+        <p class="proof"><a href="https://github.com/ychowdhrey/ultratextgen/blob/main/.github/workflows/ga4-weekly-snapshot.yml">Weekly snapshot workflow</a><a href="https://github.com/ychowdhrey/ultratextgen/blob/main/.github/workflows/link-rot.yml">Manual link audit</a></p>
+      </div>
+      <div class="sub">
+        <h4>I wrote down how the product gets built</h4>
+        <p class="tags"><span class="tag t-built">Built</span><span class="who">Eight public skills</span></p>
+        <p>Recurring jobs became instructions coding agents can follow. Two I'd start with:</p>
+        <ul class="spot">
+          <li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/build-a-gate">Build a Gate</a><span>When the same mistake shows up twice, turn it into a check that catches it before the next release.</span></li>
+          <li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/locale-batch">Locale Batch</a><span>Translate a set of pages into another language in a fixed order, so parallel work doesn't collide.</span></li>
+        </ul>
+        <details class="skills-all"><summary>All eight UltraTextGen skills</summary><ul><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/steward">Steward</a><span>Plan changes and run the right checks.</span></li><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/ship-page">Ship Page</a><span>Take a search-led page from brief to release.</span></li><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/locale-batch">Locale Batch</a><span>Translate and validate pages across locales.</span></li><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/build-a-gate">Build a Gate</a><span>Turn recurring failures into automated checks.</span></li><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/page-art">Page Art</a><span>Generate page illustrations and share images.</span></li><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/add-unicode-style">Add Unicode Style</a><span>Add and verify a text style.</span></li><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/printables-surface">Printables Surface</a><span>Build and test printable previews and exports.</span></li><li><a href="https://github.com/ychowdhrey/ultratextgen/tree/main/.claude/skills/editorial-remediation">Editorial Remediation</a><span>Improve copy and check it against editorial standards.</span></li></ul></details>
+      </div>
+    </div>
+  </article>
+  <div class="build-grid">
+    <article class="build" id="pronunced" style="--c:#1E8A68">
+      <p class="eyebrow">Video system</p>
+      <h3>I built a system behind one-word videos</h3>
+      <p class="tags"><span class="tag t-built">Built</span><span class="who">Tagging rulebook</span></p>
+      <p>On PRONUNCED, the video format was simple: one word, said clearly. The work behind it was deciding where each word belonged and making that decision consistently. I designed a tagging rulebook so a list of words could become primary playlists, related playlists and a short list of ambiguous cases to review.</p>
+      <p class="proof"><a href="https://github.com/ychowdhrey/PRONUNCED">PRONUNCED</a></p>
+    </article>
+    <article class="build" id="local-data" style="--c:#9A4F86">
+      <p class="eyebrow">Local data</p>
+      <h3>Local data taught me what generic models miss</h3>
+      <p class="tags"><span class="tag t-built">Built</span><span class="who">With a collaborator</span></p>
+      <p>With Ramsha Firdous, I co-built a model to standardise Malaysian addresses. Local abbreviations and inconsistent formatting made it a good test of whether a model could handle something people here see all the time. I also explored computer vision with a parcel-conveyability prototype and a licence-plate annotation project.</p>
+      <p class="proof"><a href="https://huggingface.co/ramshafirdous/malaysian-address-corrector-lora">Address-correction model, co-built with Ramsha Firdous</a><a href="https://universe.roboflow.com/ychowdhrey/conveyable-or-not-lhaif">Parcel conveyability</a><a href="https://universe.roboflow.com/ychowdhrey/pakistan-license-plates-rnid2">Licence-plate project</a></p>
+    </article>
+    <article class="build" id="testing" style="--c:#1E8A68">
+      <p class="eyebrow">Evaluation</p>
+      <h3>Published, even though it found no gain</h3>
+      <p class="tags"><span class="tag t-ran">Ran once</span><span class="who">Two experiments, published</span></p>
+      <p>Two experiments and 2,460 responses found no demonstrated improvement in task performance from motivational phrasing. The methods, code and results are public.</p>
+      <p class="proof"><a href="https://github.com/ychowdhrey/larger-than-life-prompts">Larger Than Life Prompts</a></p>
+      <p class="earlier"><span>Earlier experiments</span><a href="https://github.com/ychowdhrey/seo-scripts">SEO Scripts</a> · search and site analysis. <a href="https://github.com/ychowdhrey?tab=repositories">All public repositories</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="cta closing" aria-labelledby="cta-title">
+  <p class="kicker">What keeps me going</p>
+  <h2 id="cta-title">Still getting more AI-pilled every day</h2>
+  <p class="closing-copy">Every time I build something, I find another thing I don't understand yet. That's what keeps me going. I want to learn more about the maths and engineering, run better experiments, and build tools that make real work easier. Then I'll share what worked, including the tests that came back with nothing.</p>
+  <p>If you're building a marketing team that works this way, I'd like to compare notes.</p>
+  <p class="cta-links"><a href="https://www.linkedin.com/in/ychowdhrey">Connect on LinkedIn</a><a href="https://github.com/ychowdhrey">See the code on GitHub</a></p>
+</section>
+
   <footer><p>Yasir Chowdhrey · Independent projects and experiments. Views are my own.</p><p><a href="https://github.com/ychowdhrey">github.com/ychowdhrey</a></p></footer>
 </div>
 <script>(function(){
@@ -309,7 +532,7 @@ a.byline{text-decoration:none}
     stories.forEach(function(s,k){s.classList.toggle('on',k===cur);});
     btns.forEach(function(b){var on=+b.dataset.i===cur;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');});
     prev.disabled=cur===0; next.disabled=cur===stories.length-1;
-    count.textContent=(cur<9?(cur+1)+' / 9':'Next');
+    count.textContent=(cur<6?(cur+1)+' / 6':'Repeat');
     if(focus) btns[cur].focus();
   }
   btns.forEach(function(b){
